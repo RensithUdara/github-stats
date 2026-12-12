@@ -134,4 +134,7 @@ dmypy.json
 # PyCharm project files
 .idea
 node_modules
-config.bat
+.env
+.env.*
+.env.local
+.env.production
